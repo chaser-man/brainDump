@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BrainDump Support</title>
+    <meta name="description" content="Support page for the BrainDump journaling app." />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --fg: #0f172a; /* slate-900 */
+        --muted: #475569; /* slate-600 */
+        --border: #e2e8f0; /* slate-200 */
+        --accent: #6366f1; /* indigo-500 */
+        --accent-fg: #ffffff;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: var(--bg);
+        color: var(--fg);
+        line-height: 1.6;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        background: #fafafa;
+      }
+      .container {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .logo {
+        width: 36px;
+        height: 36px;
+        display: grid;
+        place-items: center;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%);
+        color: #fff;
+        font-weight: 700;
+      }
+      h1 { font-size: 28px; margin: 0; }
+      h2 { font-size: 22px; margin: 28px 0 12px; }
+      p { margin: 8px 0 0; color: var(--muted); }
+      .card {
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin-top: 16px;
+        background: #fff;
+      }
+      .list { margin: 0; padding-left: 18px; color: var(--muted); }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .cta {
+        display: inline-block;
+        margin-top: 12px;
+        background: var(--accent);
+        color: var(--accent-fg);
+        padding: 10px 14px;
+        border-radius: 10px;
+        font-weight: 600;
+      }
+      footer {
+        border-top: 1px solid var(--border);
+        margin-top: 36px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      @media (min-width: 760px) {
+        .grid { grid-template-columns: 1fr 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container brand">
+        <div class="logo" aria-hidden="true">BD</div>
+        <div>
+          <h1>BrainDump Support</h1>
+          <p>Simple, private journaling. We're here to help.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Get Help</h2>
+        <p>Have a question, found a bug, or want to request a feature? Reach out anytime.</p>
+        <a class="cta" href="mailto:nielsen.chase@icloud.com?subject=BrainDump%20Support">Email Support</a>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>FAQ</h2>
+          <ul class="list">
+            <li><strong>Where are my entries stored?</strong> On-device using Apple's SwiftData for reliable, private persistence.</li>
+            <li><strong>Do I need an account?</strong> No account required. Just open and journal.</li>
+            <li><strong>Can I edit entries?</strong> Yes. Open an entry and tap Edit to update text or mood.</li>
+            <li><strong>How do I delete an entry?</strong> Swipe left on an entry in the list and tap Delete.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Tips</h2>
+          <ul class="list">
+            <li>Use the search bar to quickly find past thoughts.</li>
+            <li>Tag entries with an emoji mood to track how you feel over time.</li>
+            <li>Keep titles short; the body is perfect for details.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Privacy</h2>
+        <p>Your journal is yours. BrainDump stores data on your device and does not track you.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; <span id="year"></span> BrainDump. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+  </html>
+
+
